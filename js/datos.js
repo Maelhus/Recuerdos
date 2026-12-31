@@ -2,7 +2,7 @@
 const D={
  para:"Mi persona favorita", de:"Con amor, yo",
  frase:"Guardé aquí mis momentos favoritos contigo",
- inicio:"1984-12-26",
+ inicio:"2026-12-26",
  cancion:"audio/cancion.mp3", voz:"audio/voz.mp3",
  fotos:[["img/foto1.jpg","Primera cita"],["img/foto2.jpg","Aquel viaje"],["img/foto3.jpg","Tu risa"],["img/foto4.jpg","Nosotros"],["img/foto5.jpg","Ese abrazo"],["img/foto6.jpg","Lo que viene"]],
  carta:["Guapa:","Cada papelito de este frasco es un momento que no quiero olvidar. Gracias por hacer mis días más bonitos, aunque a veces llegues a la firme.","Todavía nos quedan muchos momentos por guardar.", "Te quiero."],
