@@ -5,7 +5,7 @@ const D={
  inicio:"1984-12-26",
  cancion:"audio/cancion.mp3", voz:"audio/voz.mp3",
  fotos:[["img/foto1.jpg","Primera cita"],["img/foto2.jpg","Aquel viaje"],["img/foto3.jpg","Tu risa"],["img/foto4.jpg","Nosotros"],["img/foto5.jpg","Ese abrazo"],["img/foto6.jpg","Lo que viene"]],
- carta:["Mi amor:","Cada papelito de este frasco es un momento que no quiero olvidar. Gracias por hacer mis días más bonitos, aunque a veces llegues a la firme.","Todavía nos quedan muchos por guardar."],
+ carta:["Guapa:","Cada papelito de este frasco es un momento que no quiero olvidar. Gracias por hacer mis días más bonitos, aunque a veces llegues a la firme.","Todavía nos quedan muchos momentos por guardar.", "Te quiero."],
  linea:[["26 de diciembre de 1984","Donde empezó todo"],["Agosto de 2026","Nuestro primer viaje"],["Diciembre de 2026","Una Navidad inolvidable"]],
  lugares:[[22,68,"El parque: nuestras primeras caminatas"],[52,30,"El café donde hablamos por horas"],[78,62,"La playa de aquel atardecer"]],
  preguntas:[ // [pregunta, opciones, posición de la correcta: 0, 1 o 2]
